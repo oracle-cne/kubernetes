@@ -15,7 +15,7 @@
 %global patch          {{{ .patch }}}
 %global image_registry container-registry.oracle.com/olcne
 
-%global image_version %{version}
+%global image_version %{version}-2
 
 Name:          kubernetes-container-image
 Version:       {{{$version}}}
@@ -27,6 +27,7 @@ URL:           https://kubernetes.io
 Vendor:        Oracle America
 ExclusiveArch: x86_64 ppc64le %{arm} aarch64
 Source:        %{name}-%{version}.tar.bz2
+BuildRequires: golang
 
 %description
 Kubernetes (K8s) is an open-source system for automating deployment, scaling, and management of containerized applications.

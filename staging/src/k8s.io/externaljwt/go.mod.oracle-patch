@@ -1,0 +1,25 @@
+diff --git a/staging/src/k8s.io/externaljwt/go.mod b/staging/src/k8s.io/externaljwt/go.mod
+index 512669993c1f134e149489ca45f8cae00a62ceb3..bbfe0c74c69192bff9327d2bdff3be899237637e 100644
+--- a/staging/src/k8s.io/externaljwt/go.mod
++++ b/staging/src/k8s.io/externaljwt/go.mod
+@@ -2,7 +2,7 @@
+ 
+ module k8s.io/externaljwt
+ 
+-go 1.25.0
++go 1.26.11
+ 
+ godebug default=go1.23
+ 
+@@ -15,8 +15,8 @@ require (
+ )
+ 
+ require (
+-	golang.org/x/net v0.58.0 // indirect
+-	golang.org/x/sys v0.47.0 // indirect
+-	golang.org/x/text v0.41.0 // indirect
++	golang.org/x/net v0.62.0 // indirect
++	golang.org/x/sys v0.49.0 // indirect
++	golang.org/x/text v0.43.0 // indirect
+ 	google.golang.org/genproto/googleapis/rpc v0.0.0-20260526163538-3dc84a4a5aaa // indirect
+ )

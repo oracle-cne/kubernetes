@@ -1,0 +1,13 @@
+diff --git a/staging/src/k8s.io/code-generator/examples/go.work b/staging/src/k8s.io/code-generator/examples/go.work
+index 8081ac9eefbc34c9a9a2c84e05b853569bffac17..d2de7c345cc302b60b5d79bcaae0c6f6f5104a41 100644
+--- a/staging/src/k8s.io/code-generator/examples/go.work
++++ b/staging/src/k8s.io/code-generator/examples/go.work
+@@ -1,7 +1,7 @@
+ // This is a hack, but it prevents go from climbing further and trying to
+ // reconcile the various deps across the "real" modules and this one.
+ 
+-go 1.25.0
++go 1.26.11
+ 
+ godebug default=go1.23
+ 
