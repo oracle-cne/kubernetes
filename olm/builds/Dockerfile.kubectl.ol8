@@ -2,7 +2,7 @@ FROM container-registry.oracle.com/os/oraclelinux:8-slim
 ARG BINARY
 ARG VERSION
 
-RUN microdnf install -y tar bzip2 &&\
+RUN microdnf install -y tar{{{ if and (eq .major "1") (eq .minor "32") (eq .patch "13") }}} which{{{ end }}} bzip2 &&\
     microdnf clean all &&\
     rm -rf /var/cache/yum/*
 

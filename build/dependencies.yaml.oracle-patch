@@ -1,0 +1,26 @@
+diff --git a/build/dependencies.yaml b/build/dependencies.yaml
+index f1d46541ca44a159b96273869562f404bf5d0585..62d905bdff4825920b6fd44c70f1b4639189709e 100644
+--- a/build/dependencies.yaml
++++ b/build/dependencies.yaml
+@@ -110,11 +110,20 @@ dependencies:
+     - path: cluster/images/etcd/Makefile
+       match: 'GOLANG_VERSION := \d+.\d+(alpha|beta|rc)?\.?(\d+)?'
+ 
++  # Oracle RPM builds use the security toolchain pinned in .go-version.
++  - name: "golang: Oracle security build"
++    version: 1.26.11
++    refPaths:
++    - path: .go-version
++    - path: buildrpm/kubernetes.spec
++      match: 'BuildRequires: golang >= '
++    - path: buildrpm/kubernetes-container-image.spec
++      match: 'BuildRequires: golang >= '
++
+   # Golang
+   - name: "golang: upstream version"
+     version: 1.24.13
+     refPaths:
+-    - path: .go-version
+     - path: build/build-image/cross/VERSION
+     - path: staging/publishing/rules.yaml
+       match: 'default-go-version\: \d+.\d+(alpha|beta|rc)?\.?(\d+)?'

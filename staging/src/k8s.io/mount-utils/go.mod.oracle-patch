@@ -1,0 +1,22 @@
+diff --git a/staging/src/k8s.io/mount-utils/go.mod b/staging/src/k8s.io/mount-utils/go.mod
+index 2c549d6e6483ff9a8670fb2faeacbac7731e4d3c..73a47ebb165e1873f0b5c023c25cc68b56e35ed1 100644
+--- a/staging/src/k8s.io/mount-utils/go.mod
++++ b/staging/src/k8s.io/mount-utils/go.mod
+@@ -2,7 +2,7 @@
+ 
+ module k8s.io/mount-utils
+ 
+-go 1.25.0
++go 1.26.11
+ 
+ godebug default=go1.23
+ 
+@@ -13,7 +13,7 @@ require (
+ 	github.com/moby/sys/userns v0.1.0
+ 	github.com/stretchr/testify v1.11.1
+ 	golang.org/x/exp v0.0.0-20240719175910-8a7402abbf56
+-	golang.org/x/sys v0.47.0
++	golang.org/x/sys v0.49.0
+ 	k8s.io/klog/v2 v2.130.1
+ 	k8s.io/utils v0.0.0-20241104100929-3ea5e8cea738
+ )

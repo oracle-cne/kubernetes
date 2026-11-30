@@ -1,0 +1,7 @@
+diff --git a/.go-version b/.go-version
+index 0e0c284d88ab0ad5727ae22394ace504d3d67f89..fabf6632abc7518a2628182817af9850d0ee48c5 100644
+--- a/.go-version
++++ b/.go-version
+@@ -1 +1 @@
+-1.25.9
++1.26.11
