@@ -15,7 +15,7 @@
 %global patch          {{{ .patch }}}
 %global image_registry container-registry.oracle.com/olcne
 
-%global image_version %{version}
+%global image_version %{version}-1
 
 Name:          kubernetes-container-image
 Version:       {{{$version}}}

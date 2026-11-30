@@ -1,0 +1,13 @@
+diff --git a/staging/src/k8s.io/kms/internal/plugins/_mock/go.work b/staging/src/k8s.io/kms/internal/plugins/_mock/go.work
+index 72f06a1b4368c0926d9b4e701446a8db0810e630..031dadd48cb92d9b9613f55fb84d2c9673e95bc0 100644
+--- a/staging/src/k8s.io/kms/internal/plugins/_mock/go.work
++++ b/staging/src/k8s.io/kms/internal/plugins/_mock/go.work
+@@ -1,7 +1,7 @@
+ // This is a hack, but it prevents go from climbing further and trying to
+ // reconcile the various deps across the "real" modules and this one.
+ 
+-go 1.25.0
++go 1.26.0
+ 
+ godebug default=go1.24
+ 

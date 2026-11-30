@@ -1,0 +1,12 @@
+diff --git a/go.work b/go.work
+index 63e22d623d8d4f5307e416cb2e913d11b07ef0a8..3f17b70b1aaa6b573caa13813203bc2db9b509be 100644
+--- a/go.work
++++ b/go.work
+@@ -1,6 +1,6 @@
+ // This is a generated file. Do not edit directly.
+ 
+-go 1.25.0
++go 1.26.0
+ 
+ godebug default=go1.24
+ 

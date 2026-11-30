@@ -1,0 +1,24 @@
+diff --git a/staging/src/k8s.io/kube-scheduler/go.mod b/staging/src/k8s.io/kube-scheduler/go.mod
+index e0a3ecaec84787c7236056e9aa153395c6145b28..0b078cca7c3e8861f4bfefbcf21f54fe39beaf44 100644
+--- a/staging/src/k8s.io/kube-scheduler/go.mod
++++ b/staging/src/k8s.io/kube-scheduler/go.mod
+@@ -2,7 +2,7 @@
+ 
+ module k8s.io/kube-scheduler
+ 
+-go 1.25.0
++go 1.26.0
+ 
+ godebug default=go1.24
+ 
+@@ -23,8 +23,8 @@ require (
+ 	github.com/modern-go/concurrent v0.0.0-20180306012644-bacd9c7ef1dd // indirect
+ 	github.com/modern-go/reflect2 v1.0.2 // indirect
+ 	github.com/x448/float16 v0.8.4 // indirect
+-	golang.org/x/net v0.58.0 // indirect
+-	golang.org/x/text v0.41.0 // indirect
++	golang.org/x/net v0.62.0 // indirect
++	golang.org/x/text v0.43.0 // indirect
+ 	gopkg.in/inf.v0 v0.9.1 // indirect
+ 	k8s.io/klog/v2 v2.130.1 // indirect
+ 	k8s.io/utils v0.0.0-20241104100929-3ea5e8cea738 // indirect

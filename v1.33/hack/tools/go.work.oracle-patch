@@ -1,0 +1,13 @@
+diff --git a/hack/tools/go.work b/hack/tools/go.work
+index bc4290def2c273a07a00a6caa6cf5a2b512f15c9..72f06a1b4368c0926d9b4e701446a8db0810e630 100644
+--- a/hack/tools/go.work
++++ b/hack/tools/go.work
+@@ -1,7 +1,7 @@
+ // This is a hack, but it prevents go from climbing further and trying to
+ // reconcile the various deps across the "real" modules and this one.
+ 
+-go 1.24.0
++go 1.25.0
+ 
+ godebug default=go1.24
+ 

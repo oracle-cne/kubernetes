@@ -1,0 +1,20 @@
+diff --git a/hack/unwanted-dependencies.json b/hack/unwanted-dependencies.json
+index b31e33da672c0cb7dc1c44babfda07006b5d4b4d..2befb6c920efef5a0f8dd1fe1b3e32212877d5a7 100644
+--- a/hack/unwanted-dependencies.json
++++ b/hack/unwanted-dependencies.json
+@@ -174,7 +174,6 @@
+         "github.com/grpc-ecosystem/grpc-gateway",
+         "go.etcd.io/etcd/api/v3",
+         "go.etcd.io/etcd/client/v3",
+-        "go.etcd.io/etcd/pkg/v3",
+         "go.etcd.io/etcd/raft/v3",
+         "go.etcd.io/etcd/server/v3",
+         "google.golang.org/genproto",
+@@ -258,7 +257,6 @@
+         "github.com/grpc-ecosystem/go-grpc-middleware",
+         "github.com/grpc-ecosystem/grpc-gateway",
+         "go.etcd.io/etcd/api/v3",
+-        "go.etcd.io/etcd/client/v3",
+         "go.etcd.io/etcd/server/v3"
+       ],
+       "gopkg.in/yaml.v2": [

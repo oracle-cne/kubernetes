@@ -1,0 +1,13 @@
+diff --git a/pkg/kubelet/kubelet_server_journal_linux.go b/pkg/kubelet/kubelet_server_journal_linux.go
+index bf550e6b946507f9154095114fc866e86c4d59ad..dabbb1cfa0ef6ec8069d9f321a3eddf8b62a7dcc 100644
+--- a/pkg/kubelet/kubelet_server_journal_linux.go
++++ b/pkg/kubelet/kubelet_server_journal_linux.go
+@@ -26,7 +26,7 @@ import (
+ 	"os/exec"
+ 	"strings"
+ 
+-	securejoin "github.com/cyphar/filepath-securejoin"
++	securejoin "github.com/cyphar/filepath-securejoin/pathrs-lite"
+ 	unix "golang.org/x/sys/unix"
+ )
+ 
